@@ -55,6 +55,12 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 7. The motor is switched off using DPST switch 1 after bringing all the rheostats to their initial positions.
 
 ## CIRCUIT DIAGRAM
+OPEN CIRCUIT
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-02 at 6 34 06 PM" src="https://github.com/user-attachments/assets/e7e52622-d072-46c6-9c3e-0ff985110b69" />
+
+LOAD CIRCUIT
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-02 at 6 34 07 PM" src="https://github.com/user-attachments/assets/cf8f1ead-4fdd-488f-8b8c-bbc018e35c01" />
+
 
 
 
@@ -65,14 +71,14 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee) D.C. machine experiment and paste screenshots showing the circuit, meter readings and plotted characteristics.
 
 ### A. Open circuit test – simulation
-<img width="1599" height="899" alt="WhatsApp Image 2026-11-29 at 6 56 05 PM" src="https://github.com/user-attachments/assets/7574d31f-3157-4688-9d30-15de0d6a2dab" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-02 at 6 53 28 PM" src="https://github.com/user-attachments/assets/77ad2f80-0853-4dd5-a459-b9ae4410f849" />
 
 
 **Figure 2:** Virtual Lab simulation – open circuit test
 
 ### B. Load test – simulation
+<img width="882" height="395" alt="WhatsApp Image 2026-12-02 at 7 03 42 PM" src="https://github.com/user-attachments/assets/c07d3b62-bce9-4ab9-9449-71489e8e2170" />
 
-<img width="1599" height="899" alt="WhatsApp Image 2026-11-29 at 6 56 19 PM" src="https://github.com/user-attachments/assets/a693b166-6984-4c21-86d8-9e9052408f35" />
 
 
 **Figure 3:** Virtual Lab simulation – load test
